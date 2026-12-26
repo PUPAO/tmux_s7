@@ -1,4 +1,7 @@
+__pycache__/
+*.py[cod]
 .env
 *.log
 *.pid
-__pycache__/
+downloads/
+.DS_Store
